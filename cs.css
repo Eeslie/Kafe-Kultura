@@ -1,0 +1,161 @@
+:root {
+    --body-primary-color: #f2ebe5;
+    --body-secondary-color: #dfd4b8;
+    --text-small: #99AABB;
+    --text-big: #A67B5b;
+    --text-smallest: #733117;
+    --font-title: 'Ubuntu', sans-serif;
+    --font-body: 'Raleway', sans-serif;
+}
+
+ul li{
+    font-family: var(--font-body);
+}
+.nav-name{
+    font-family: var(--font-title);
+}
+
+.nav-custom{
+    font-family: var(--font-body);
+    font-weight: bold;
+   
+}
+
+
+/*to make cafe kultura disappear in super small screen */
+@media (max-width: 337px) {
+    .nav-name {
+        font-size: 1rem !important;
+    }
+}
+
+
+body{
+    background-color: var(--body-primary-color);
+    padding-top: 75px;
+}
+
+p{
+    font-family: var(--font-body);    
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-title);
+}
+
+
+.hero-section h1 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-button{
+    font-family: var(--font-body);
+}
+
+
+
+/* footer */
+footer{
+    background-color: var(--body-secondary-color) !important;
+   
+}
+
+.footer-text{
+    color: var(--text-big) !important;
+    text-decoration: none;
+}
+
+.footer-text:hover{
+    color: var(--text-smallest);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.footer-head{
+    color: var(--text-smallest);
+    font-weight: bold;
+
+}
+
+.footer-bottom{
+    color: var(--text-smallest);
+    text-decoration: none;
+}
+
+.footer-copy{
+    color: var(--text-smallest);
+}
+
+.footer-bottom:hover{
+    color: var(--text-smallest);
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Footer responsive for icons*/
+
+.icon-width {
+    width: 50%;
+  }
+
+.d-flex a i{
+    color: var(--text-smallest);
+}
+
+
+  
+
+@media (max-width: 991px) {
+    .d-flex a i {
+      font-size: 2.2rem;
+      padding-right: 7px;
+    }
+
+    .icon-width{
+        width: 75%;
+        
+    }
+  }
+
+  @media (max-width: 768px) {
+    .d-flex a i {
+        font-size: 2.2rem;
+      }
+
+    .icon-width {
+      width: 50%;
+      margin-left: 25%;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .icon-width {
+        width: 50%;
+        margin-left: 25%;
+      }
+
+    .d-flex a i {
+      font-size: 2.5rem; 
+    }
+  }
+
+
+  /*Franchise */
+
+@media (max-width: 991px) and (min-width: 768px) { 
+    .franchise-container{
+        width: 700px !important;
+        margin: auto; 
+    }
+}
+
+@media (max-width: 767px) { 
+    .franchise-container {
+        width: 90% !important;
+        margin: auto; 
+    }
+}
+
+

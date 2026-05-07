@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Section - Cafe Kultura</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+     crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">    
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Ubuntu:wght@400;500;700&display=swap"
+     rel="stylesheet">
+    <link rel="stylesheet" href="cs.css">
+    <link rel="stylesheet" href="styles7menu.css">
+ 
+</head>
+<body>
+  <!--NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light  shadow-sm fixed-top" style="background-color: #f2ebe5; color:#A67B5b;">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="images/cafe-kultura-logo.png" alt="logo" class="navbar-logo" style="width: 60px;">
+            <span class="ms-2  fs-3 nav-name">CAFE KULTURA</span>
+          
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavCollapse" aria-controls="navbarNavCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavCollapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link nav-custom" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-custom" href="menu.html">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-custom" href="aboutus.html">About us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-custom" href="contactus.html">Contact us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link nav-custom" href="rewards.html">Rewards</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!--NAV END-->
+    
+<section id="stores" class="stores-section">
+    <h2 class="section-title">Coffee Section</h2>
+    
+    <div class="cards-wrapper">
+        <!-- Espresso Card -->
+        <div class="cd1card">
+            <div class="cd1card-inner">
+                <div class="cd1card-front">
+                    <h3>Espresso</h3>
+                    <hr>
+                    <img src="images/Espresso.jpg" alt="Espresso">
+                </div>
+                <div class="cd1card-back">
+                    <h3>Espresso</h3>
+                    <p>A strong coffee brewed by forcing steam through ground coffee beans.</p>
+                    <button onclick="openModal('Espresso', '₱149.00' ,'Enjoy our delicious Espresso')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Matcha Card -->
+        <div class="cd2card">
+            <div class="cd2card-inner">
+                <div class="cd2card-front">
+                    <h3>Matcha</h3>
+                    <hr>
+                    <img src="images/matcha.jpg" alt="Matcha">
+                </div>
+                <div class="cd2card-back">
+                    <h3>Matcha</h3>
+                    <p>Green tea powder mixed with water to create a rich, creamy beverage.</p>
+                    <button onclick="openModal('Matcha', '₱149.00' ,'Enjoy our delicious Matcha')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Black Coffee Card -->
+        <div class="cd3card">
+            <div class="cd3card-inner">
+                <div class="cd3card-front">
+                    <h3>Black Coffee</h3>
+                    <hr>
+                    <img src="images/black.jpg" alt="Black Coffee">
+                </div>
+                <div class="cd3card-back">
+                    <h3>Black Coffee</h3>
+                    <p>Pure coffee, rich in flavor without any milk or sugar.</p>
+                    <button onclick="openModal('Black Coffee', '₱99.00' ,'Enjoy our delicious Black Coffee')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Lattes Card -->
+        <div class="cd4card">
+            <div class="cd4card-inner">
+                <div class="cd4card-front">
+                    <h3>Lattes</h3>
+                    <hr>
+                    <img src="images/Lattes.jpg" alt="Lattes">
+                </div>
+                <div class="cd4card-back">
+                    <h3>Lattes</h3>
+                    <p>A creamy coffee drink made with espresso and steamed milk.</p>
+                    <button onclick="openModal('Lattes', '₱149.00' ,'Enjoy our delicious Latte')">View Prices</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="cards-wrapper">
+        <!-- Cappuccino Card -->
+        <div class="cd1card">
+            <div class="cd1card-inner">
+                <div class="cd1card-front">
+                    <h3>Cappuccino</h3>
+                    <hr>
+                    <img src="images/Cappucino.jpg" alt="Cappuccino">
+                </div>
+                <div class="cd1card-back">
+                    <h3>Cappuccino</h3>
+                    <p>A classic coffee made with equal parts espresso, steamed milk, and foam.</p>
+                    <button onclick="openModal('Cappuccino', '₱139.00' ,'Enjoy our delicious Cappuccino')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Macchiato Card -->
+        <div class="cd2card">
+            <div class="cd2card-inner">
+                <div class="cd2card-front">
+                    <h3>Macchiato</h3>
+                    <hr>
+                    <img src="images/Machiatto.jpg" alt="Macchiato">
+                </div>
+                <div class="cd2card-back">
+                    <h3>Macchiato</h3>
+                    <p>A coffee drink with a small amount of milk, usually foamed.</p>
+                    <button onclick="openModal('Macchiato', '₱159.00' ,'Enjoy our delicious Macchiato')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Americano Card -->
+        <div class="cd3card">
+            <div class="cd3card-inner">
+                <div class="cd3card-front">
+                    <h3>Americano</h3>
+                    <hr>
+                    <img src="images/Amerikano.jpg" alt="Americano">
+                </div>
+                <div class="cd3card-back">
+                    <h3>Americano</h3>
+                    <p>An espresso diluted with hot water, resulting in a rich, flavorful coffee.</p>
+                    <button onclick="openModal('Americano', '₱129.00' ,'Enjoy our delicious Americano')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Caramel Latte Card -->
+        <div class="cd4card">
+            <div class="cd4card-inner">
+                <div class="cd4card-front">
+                    <h3>Caramel Latte</h3>
+                    <hr>
+                    <img src="images/cara.jpg" alt="Caramel Latte">
+                </div>
+                <div class="cd4card-back">
+                    <h3>Caramel Latte</h3>
+                    <p>A latte with a sweet caramel flavor, perfect for a cozy treat.</p>
+                    <button onclick="openModal('Caramel Latte', '₱149.00' ,'Enjoy our delicious caramel latte')">View Prices</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <hr>
+    <br>
+
+    <!-- Croissant Section -->
+    <h2 class="section-title">Croissant Section</h2>
+    <div class="cards-wrapper">
+        <!-- Croissant Card -->
+        <div class="cd1card">
+            <div class="cd1card-inner">
+                <div class="cd1card-front">
+                    <h3>Croissant</h3>
+                    <hr>
+                    <img src="images/croissant.jpg" alt="Croissant">
+                </div>
+                <div class="cd1card-back">
+                    <h3>Croissant</h3>
+                    <p>Enjoy our flaky and buttery classic croissant.</p>
+                    <button onclick="openModal('Croissant', '₱70.00' ,'Enjoy our delicious croissant')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Strawberry Croissant Card -->
+        <div class="cd2card">
+            <div class="cd2card-inner">
+                <div class="cd2card-front">
+                    <h3>Strawberry Croissant</h3>
+                    <hr>
+                    <img src="images/strawberrycroissant.jpg" alt="Strawberry Croissant">
+                </div>
+                <div class="cd2card-back">
+                    <h3>Strawberry Croissant</h3>
+                    <p>Savor the sweet tang of our strawberry croissant.</p>
+                    <button onclick="openModal('Strawberry Croissant', '₱89.00','Enjoy our delicious strawberry croissant')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Almond Croissant Card -->
+        <div class="cd3card">
+            <div class="cd3card-inner">
+                <div class="cd3card-front">
+                    <h3>Almond Croissant</h3>
+                    <hr>
+                    <img src="images/croissantalmond.jpg" alt="Almond Croissant">
+                </div>
+                <div class="cd3card-back">
+                    <h3>Almond Croissant</h3>
+                    <p>Delight in the nutty richness of our almond croissant.</p>
+                    <button onclick="openModal('Almond Croissant', '₱79.00' ,'Enjoy our delicious almond croissant')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chocolate Croissant Card -->
+        <div class="cd4card">
+            <div class="cd4card-inner">
+                <div class="cd4card-front">
+                    <h3>Chocolate Croissant</h3>
+                    <hr>
+                    <img src="images/chocolatecroisant.jpg" alt="Chocolate Croissant">
+                </div>
+                <div class="cd4card-back">
+                    <h3>Chocolate Croissant</h3>
+                    <p>Treat yourself to the decadent taste of our chocolate croissant.</p>
+                    <button onclick="openModal('Chocolate Croissant', '₱75.00' ,'Enjoy our delicious chocolate croissant')">View Prices</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <!-- Coffee Beans Section -->   
+     <hr>
+    <h2 class="section-title">Coffee Beans Section</h2>
+    <div class="cards-wrapper">
+        <!-- Barako Card -->
+        <div class="cd1card">
+            <div class="cd1card-inner">
+                <div class="cd1card-front">
+                    <h3>Barako</h3>
+                    <hr>
+                    <img src="images/barako.jpg" alt="Barako">
+                </div>
+                <div class="cd1card-back">
+                    <h3>Barako</h3>
+                    <p>Enjoy our Barako coffee beans fresh from the local farmers of the Philippines.</p>
+                    <button onclick="openModal('Barako', '₱299.00','Enjoy our delicious coffee beans')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guatamela Card -->
+        <div class="cd2card">
+            <div class="cd2card-inner">
+                <div class="cd2card-front">
+                    <h3>Guatamela</h3>
+                    <hr>
+                    <img src="images/gumatamela.png" alt="Guatamela">
+                </div>
+                <div class="cd2card-back">
+                    <h3>Guatamela</h3>
+                    <p>Savor the bold flavors of our Guatamela coffee beans.</p>
+                    <button onclick="openModal('Guatamela', '₱350.00','Enjoy our delicious coffee beans')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bru (Roasted) Card -->
+        <div class="cd3card">
+            <div class="cd3card-inner">
+                <div class="cd3card-front">
+                    <h3>Bru (Roasted)</h3>
+                    <hr>
+                    <img src="images/Bru.jpg" alt="Bru (Roasted)">
+                </div>
+                <div class="cd3card-back">
+                    <h3>Bru (Roasted)</h3>
+                    <p>Experience the deep, robust flavor of our Bru roasted coffee beans.</p>
+                    <button onclick="openModal('Bru (Roasted)', '₱249.50','Enjoy our delicious coffee beans')">View Prices</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arabika Card -->
+        <div class="cd4card">
+            <div class="cd4card-inner">
+                <div class="cd4card-front">
+                    <h3>Arabika</h3>
+                    <hr>
+                    <img src="images/arabika.jpg" alt="Arabika">
+                </div>
+                <div class="cd4card-back">
+                    <h3>Arabika</h3>
+                    <p>Relish the smooth, rich taste of our Arabika coffee beans.</p>
+                    <button onclick="openModal('Arabika', '₱299.00','Enjoy our delicious coffee beans')">View Prices</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <hr>
+    <!-- Gift Cards Section -->
+<!-- Gift Cards Section -->
+<h2 class="section-title">Gift Cards Section</h2>
+<div class="cards-wrapper">
+    <!-- Gift Card 1 -->
+    <div class="cd1card">
+        <div class="cd1card-inner">
+            <div class="cd1card-front">
+                <h3>Gift Card 1</h3>
+                <hr>
+                <img src="images/giftcard1.png" alt="Gift Card 1">
+            </div>
+            <div class="cd1card-back">
+                <h3>Gift Card 1</h3>
+                <p>Surprise someone with our special Gift Card.</p>
+                <button onclick="openModal('Gift Card 1', '₱250.00', 'Perfect for any occasion.')">View Prices</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Card 2 -->
+    <div class="cd2card">
+        <div class="cd2card-inner">
+            <div class="cd2card-front">
+                <h3>Gift Card 2</h3>
+                <hr>
+                <img src="images/gc2.png" alt="Gift Card 2">
+            </div>
+            <div class="cd2card-back">
+                <h3>Gift Card 2</h3>
+                <p>Surprise someone with our special Gift Card.</p>
+                <button onclick="openModal('Gift Card 2', '₱500.00', 'A thoughtful gift for your loved ones.')">View Prices</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Card 3 -->
+    <div class="cd3card">
+        <div class="cd3card-inner">
+            <div class="cd3card-front">
+                <h3>Gift Card 3</h3>
+                <hr>
+                <img src="images/giftcard3.png" alt="Gift Card 3">
+            </div>
+            <div class="cd3card-back">
+                <h3>Gift Card 3</h3>
+                <p>Surprise someone with our special Gift Card.</p>
+                <button onclick="openModal('Gift Card 3', '₱700.00', 'Treat someone special perfect for any coffee lover.')">View Prices</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gift Card 4 -->
+    <div class="cd4card">
+        <div class="cd4card-inner">
+            <div class="cd4card-front">
+                <h3>Gift Card 4</h3>
+                <hr>
+                <img src="images/giftcard4.png" alt="Gift Card 4">
+            </div>
+            <div class="cd4card-back">
+                <h3>Gift Card 4</h3>
+                <p>Customise your own Gift Card!</p>
+                <button onclick="openModal('Gift Card 4', 'Contact Us for your desired balance', 'Design your own gift card and choose the amount.')">View Prices</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Modal -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <p id="modalPrice"></p>
+            <button id="add-to-cart-btn" class="add-to-cart-btn" onclick="redirectToCheckout()">Add to Cart</button>
+        </div>
+    </div>
+    </section>
+ 
+    <!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted"> 
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5  pt-5">
+        <!-- Grid row -->
+        <div class="row mt-3 justify-content-between">
+          <div class="col-md-3 col-lg-3 col-xl-3  mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 footer-head">
+              Catch us here
+            </h6>
+            <p>
+              <a href="aboutus.html" class="footer-text">About us</a>
+            </p>
+            <p>
+              <a href="contactus.html" class="footer-text">Contact us</a>
+            </p>
+            <p>
+              <a href="storelocator.html" class="footer-text">Store locator</a>
+            </p>
+            <p>
+              <a href="policy.html" class="footer-text">Privacy Policy</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+  
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-3 col-xl-3 mb-4 ">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 footer-head">
+              Visit Here
+            </h6>
+            <p>
+              <a href="menu.html" class="footer-text">In-Store Menu</a>
+            </p>
+            <p>
+              <a href="customer_service.html" class="footer-text">Customer Service</a>
+            </p>
+            <p>
+              <a href="franchise.html" class="footer-text">Franchising</a>
+            </p>
+            <p>
+              <a href="terms.html" class="footer-text">Terms of Service</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+  
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-3 col-xl-3 mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 footer-head">Company</h6>
+            <p>
+              <a href="aboutus.html#faq" class="footer-text">faQs</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+           <!--SOCIAL COLUMN-->
+           <div class="col-md-3 col-lg-3 col-xl-3 mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4 footer-head">Connect</h6>
+            <div class="d-flex justify-content-between icon-width">
+              <a href="facebook.com" class="text-reset fw-bold">
+                <i class="fab fa-facebook-f fa-2x "></i>
+              </a>
+              <a href="#instagram.com" class="text-reset">
+                <i class="fab fa-instagram fa-2x "></i>
+              </a>
+              <a href="youtube.com" class="text-reset">
+                <i class="fab fa-youtube fa-2x "></i>
+              </a>
+            </div>
+          </div>
+          
+          <!--END SOCIAL COLUMN-->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      <span class="footer-copy">© 2024 Copyright:</span>
+      <a class="footer-bottom" href="https://mdbootstrap.com/">cafekultura.com</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.0.7/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <script>
+        function openModal(itemName, itemPrice, itemDescription) {
+            document.getElementById("modalTitle").innerText = itemName;
+            document.getElementById("modalPrice").innerText = itemPrice;
+            document.getElementById("modalDescription").innerText = itemDescription;
+            document.getElementById("myModal").style.display = "block";
+        }
+
+
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            var modal = document.getElementById("myModal");
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+
+        function redirectToCheckout() {
+            window.location.href = 'checkout.html';
+        }
+    </script>
+
+</body>
+</html>
+

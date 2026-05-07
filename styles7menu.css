@@ -1,0 +1,208 @@
+
+body{
+    padding-top: 60px;
+}
+ /* Coffee Section */
+.stores-section {
+    margin-top: 60px;
+    background-color: #f0ece2;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #733117;
+}
+
+.cards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 1289px) and (min-width:1067px) {
+    .cards-wrapper{
+        padding-left: 10%;
+        justify-content: start;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width:1066px) and (min-width:960px) {
+    .cards-wrapper{
+     justify-content: start;
+     padding-left: 5%;
+    }
+}
+
+@media (max-width:1010px) and (min-width:960px) {
+    .cards-wrapper{
+        justify-content: center !important;
+    }
+  
+}
+
+
+.cd1card, .cd2card, .cd3card, .cd4card {
+    width: 300px;
+    height: 420px;
+    perspective: 1000px;
+}
+
+
+.cd1card-inner, .cd2card-inner, .cd3card-inner, .cd4card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+.cd1card:hover .cd1card-inner, .cd2card:hover .cd2card-inner, .cd3card:hover .cd3card-inner, .cd4card:hover .cd4card-inner {
+    transform: rotateY(180deg);
+}
+
+.cd1card-front, .cd2card-front, .cd3card-front, .cd4card-front,
+.cd1card-back, .cd2card-back, .cd3card-back, .cd4card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.cd1card-front img, .cd2card-front img, .cd3card-front img, .cd4card-front img {
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+}
+
+.cd1card-front h3, .cd2card-front h3, .cd3card-front h3, .cd4card-front h3 {
+    margin: 0;
+    padding: 10px;
+    background-color: rgba(115, 49, 23, 0.8);
+    color: #d4cac6;
+    font-size: 1.2rem;
+    border-radius: 0 0 15px 15px;
+}
+
+.cd1card-back, .cd2card-back, .cd3card-back, .cd4card-back {
+    background-color: #733117;
+    color: #d4cac6;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cd1card-back h3, .cd2card-back h3, .cd3card-back h3, .cd4card-back h3 {
+    margin-bottom: 15px;
+}
+
+.cd1card-back p, .cd2card-back p, .cd3card-back p, .cd4card-back p {
+    margin-bottom: 20px;
+}
+
+.cd1card-back button, .cd2card-back button, .cd3card-back button, .cd4card-back button {
+    background-color: #d4cac6;
+    color: #733117;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cd1card-back button:hover, .cd2card-back button:hover, .cd3card-back button:hover, .cd4card-back button:hover {
+    background-color: #99918c;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: #f0ece2;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #733117;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 15px;
+}
+
+.modal-header, .modal-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.modal-header h2 {
+    margin: 0;
+    color: #733117;
+}
+
+.modal-footer button {
+    background-color: #733117;
+    color: #d4cac6;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal-footer button:hover {
+    background-color: #52220f;
+    transform: scale(1.05);
+}
+
+/* Add to Cart Button */
+.add-to-cart-btn {
+    background-color: #d4cac6;
+    color: #733117;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #99918c;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+}
+
+/* Close Button */
+.close {
+    color: #52220f;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover, .close:focus {
+    color: #733117;
+    text-decoration: none;
+    cursor: pointer;
+}

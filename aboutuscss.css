@@ -1,0 +1,86 @@
+:root {
+    --body-primary-color: #f2ebe5;
+    --body-secondary-color: #dfd4b8;
+    --text-small: #99AABB;
+    --text-big: #A67B5b;
+    --text-smallest: #733117;
+    --font-title: 'Ubuntu', sans-serif;
+    --font-body: 'Raleway', sans-serif;
+}
+
+.card {
+    background-color: var(--body-secondary-color);
+}
+
+.card-title, .card-text {
+    color: var(--text-smallest);
+}
+
+/* jumbotron */
+.bg-image {
+    background-size: cover; 
+    background-position: center; 
+    margin-bottom: 100px;
+    background-repeat: no-repeat; 
+}
+  
+/* FAQS */
+
+#faq {
+    padding: 20px;
+    background-color: #f0ece2;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2em;
+    color: #52220f;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+hr {
+    border: 0;
+    border-top: 2px solid #52220f;
+    margin: 20px 0;
+}
+
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-button {
+    background-color: #733117;
+    color: #d4cac6;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    text-align: left;   
+    cursor: pointer;
+    font-size: 1.2em;
+    border-radius: 8px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.faq-button:hover {
+    background-color: #5a2d16;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.faq-content {
+    display: none;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    margin-top: 5px;
+    font-size: 1em;
+    color: #52220f;
+}
+
+

@@ -1,0 +1,117 @@
+body{
+    background-color: var(--body-primary-color);
+}
+
+p{
+    font-family: var(--font-body);    
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-title);
+}
+
+.checkout {
+    background-color: #f2ebe5; /* Replace with your desired color */
+}
+
+
+/* Checkout Page Styles */
+.checkout {
+    background-color: #f2ebe5;
+    padding: 3rem 0; /* Adjusted padding for more space */
+    color: var(--text-smallest);
+
+
+}
+
+.checkout .card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(203, 193, 173, 0.1);
+    color: var(--text-smallest);
+}
+
+.checkout .card-body {
+    padding: 1.5rem;
+    color: var(--text-smallest);
+}
+
+.checkout h4 {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    font-family: var(--font-body);    
+    color: var(--text-smallest);
+}
+
+.checkout .form-control {
+    border-radius: 4px;
+    box-shadow: none;
+}
+
+.checkout .btn {
+    font-size: 1.25rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+}
+
+/* Responsive adjustments for checkout form */
+@media (max-width: 767.98px) {
+    .checkout .form-row {
+        flex-direction: column;
+    }
+
+    .checkout .form-group {
+        margin-bottom: 1rem;
+    }
+}
+
+
+/* footer */
+footer{
+    background-color: var( --body-secondary-color);
+   
+}
+
+.footer-text{
+    color: var(--text-big);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-text:hover{
+    color: var(--text-smallest);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.footer-head{
+    color: var(--text-smallest);
+    font-weight: bold;
+
+}
+
+.footer-bottom{
+    color: var(--text-smallest);
+    text-decoration: none;
+}
+
+.footer-copy{
+    color: var(--text-smallest);
+}
+
+.footer-bottom:hover{
+    color: var(--text-smallest);
+    text-decoration: none;
+    font-weight: bold;
+}
+/* Footer responsive for icons*/
+
+.icon-width {
+    width: 50%;
+  }
+
+.d-flex a i{
+    color: var(--text-smallest);
+}
+
